@@ -31,11 +31,11 @@ export class Project {
   @Column({ type: 'enum', enum: ProjectStatus, default: ProjectStatus.PLANNING })
   status!: ProjectStatus;
 
-  @Column({ nullable: true })
-  gitlabProjectId?: string;
+  // @Column({ nullable: true })
+  // gitlabProjectId?: string;
 
-  @Column({ nullable: true })
-  gitlabProjectUrl?: string;
+  // @Column({ nullable: true })
+  // gitlabProjectUrl?: string;
 
   @Column({ type: 'date', nullable: true })
   startDate?: Date;

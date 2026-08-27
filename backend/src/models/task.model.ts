@@ -20,6 +20,7 @@ export enum TaskStatus {
   IN_PROGRESS = "IN_PROGRESS",
   IN_CODE_REVIEW = "IN_CODE_REVIEW",
   IN_TEST = "IN_TEST",
+  READY_FOR_DEMO = "READY_FOR_DEMO",
   DONE = "DONE",
 }
 
@@ -44,11 +45,11 @@ export class Task {
 
   /* ---------- FK ---------- */
 
-  @Column("uuid")
-  project_id: string;
+  @Column({ type: "int" })
+  project_id: number;
 
-  @Column("uuid", { nullable: true })
-  sprint_id: string | null;
+  @Column({ type: "int", nullable: true })
+  sprint_id: number | null;
 
   @Column({ nullable: true })
   assigned_to: number | null;

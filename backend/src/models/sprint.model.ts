@@ -33,11 +33,11 @@ export class Sprint {
   @Column({ type: 'text', nullable: true })
   goal: string | null;
 
-  @Column({ type: 'date' })
-  start_date: string;
+  @Column({ type: 'date', nullable: true })
+  start_date: string | null;
 
-  @Column({ type: 'date' })
-  end_date: string;
+  @Column({ type: 'date', nullable: true })
+  end_date: string | null;
 
   @Column({
     type: 'enum',

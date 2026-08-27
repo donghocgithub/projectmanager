@@ -13,7 +13,7 @@ const migrationsPattern = isCompiled ? 'dist/migrations/*.js' : 'src/migrations/
 
 const dbConfig: any = {
   type: 'postgres',
-  synchronize: true,
+  synchronize: false, // TẮT TỰ ĐỘNG ĐỒNG BỘ ĐỂ BẢO VỆ DB
   logging: isDev,
   entities: [modelsPattern],
   migrations: [migrationsPattern],
